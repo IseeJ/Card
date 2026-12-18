@@ -88,8 +88,6 @@ h2{font-weight:400;font-size:1.45rem;text-align:center;margin:60px 0 20px}
 .night h2{margin-top:0;padding-top:6px}
 .night h2 small{display:block;font-size:1rem;color:#aab6de}
 .night .string path{stroke:#dfe6ff}
-.line.notes{grid-template-columns:repeat(4,minmax(0,1fr))}
-.line.notes .pair{grid-template-columns:minmax(0,1fr)}
 .note{padding:26px 18px 20px;background:#fffdf6;color:var(--ink);text-align:left;font-size:.98rem;line-height:1.45}
 .note time{display:block;color:#dc4646;font-size:.9rem;margin-bottom:4px}
 .note .who{display:block;color:var(--muted);font-size:.9rem;margin-bottom:8px}
@@ -101,8 +99,6 @@ footer{margin-top:56px;padding:22px 0 36px;color:var(--muted);font-size:.9rem;di
 footer a{color:var(--blue)}
 @media (max-width:1000px){
   .wrap{--side:18px;padding-top:36px}
-  .line.notes{grid-template-columns:minmax(0,1fr)}
-  .line.notes .pair{max-width:420px;width:100%;margin:0 auto;padding-left:14px;padding-right:14px}
 
   .line,.line.wide{grid-template-columns:minmax(0,1fr);gap:34px 0;padding:0}
   .pair{gap:0 20px}
@@ -122,6 +118,11 @@ footer a{color:var(--blue)}
 @media (max-width:760px){
   .links{gap:2px 20px}
   footer{flex-direction:column;padding-bottom:max(30px,env(safe-area-inset-bottom))}
+}
+@media (max-width:600px){
+  .note{padding:22px 12px 14px;font-size:.9rem}
+  .note time,.note .who,.note .where{font-size:.82rem}
+  .note .short{font-size:.86rem}
 }
 @media (max-width:350px){
   .row,.pair{grid-template-columns:minmax(0,1fr)!important}
@@ -231,7 +232,7 @@ footer a{color:var(--blue)}
     <div class="line notes">
       <svg class="string" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 8 C 250 52, 750 52, 1000 8"/></svg>
       <div class="pair">
-        <svg class="string" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 8 C 300 34, 700 34, 1000 8"/></svg>
+        <svg class="string" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6 C 250 40, 750 40, 1000 6"/></svg>
         <div class="hang" style="--r:-2deg;--y:0px;--peg:#cfe0ff">
           <div class="paper note">
             <time>April 2026</time>
@@ -241,9 +242,6 @@ footer a{color:var(--blue)}
             <span class="short">We built a filter to remove contamination from liquid argon. It comes out a lot cleaner than what we had before, and we check by timing how long electrons can travel before something grabs them.</span>
           </div>
         </div>
-      </div>
-      <div class="pair">
-        <svg class="string" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 8 C 300 34, 700 34, 1000 8"/></svg>
         <div class="hang" style="--r:1.5deg;--y:14px;--peg:#ffe9a8">
           <div class="paper note">
             <time>May 2025</time>
@@ -255,7 +253,7 @@ footer a{color:var(--blue)}
         </div>
       </div>
       <div class="pair">
-        <svg class="string" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 8 C 300 34, 700 34, 1000 8"/></svg>
+        <svg class="string" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6 C 250 40, 750 40, 1000 6"/></svg>
         <div class="hang" style="--r:-1deg;--y:14px;--peg:#ffd3e0">
           <div class="paper note">
             <time>June 2024</time>
@@ -265,9 +263,6 @@ footer a{color:var(--blue)}
             <span class="short">We tried a new detector that keeps time instead of counting charge, then used them to watch a cloud of electrons spread out as it drifts through gas. It works!</span>
           </div>
         </div>
-      </div>
-      <div class="pair">
-        <svg class="string" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 8 C 300 34, 700 34, 1000 8"/></svg>
         <div class="hang" style="--r:2.5deg;--y:0px;--peg:#d9f2b0">
           <div class="paper note">
             <time>2016 - Present</time>
